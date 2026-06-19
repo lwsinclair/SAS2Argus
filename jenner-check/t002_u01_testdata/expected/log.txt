@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA indata
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote indata (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA indata_hold
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote indata_hold (16 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=indata_hold
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 16 rows from indata_hold.
+NOTE: Wrote indata_hold (16 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

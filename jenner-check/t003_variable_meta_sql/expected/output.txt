@@ -1,0 +1,5 @@
+  VarName  VarType   VarFmt      VarLabel
+---------  -------  -------  ------------
+EMPLOYEES        N       4.     Headcount
+ TURNOVER        N  BEST12.      Turnover
+   WEIGHT        N  BEST12.  SampleWeight

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_u01_testdata",
+  "source_file": "SASpgm/U01 MaxAntalDecimaler.sas",
+  "source_blob_sha": "91c774e26e64f24d489901f6eff7239e0edfe82d",
+  "source_commit": "99a59ca512a91f8da014de86efe09d5a8362fd6e",
+  "tier": "real_data",
+  "notes": "Repository test-data prep from U01 MaxAntalDecimaler.sas run verbatim: two DATALINES tables (plain + holding-structured) and the PROC SORT by hold/row/column. External %sas2argus/%open_editor bridge calls omitted; PROC MEANS added to summarise the prepared holding table."
+}

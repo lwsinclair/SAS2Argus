@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-19T02:43:12.877521Z",
+  "_captured_run_id": "r_019eddc28d017282bfed92d24f0abd72",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote indata (20 rows, 4 columns).",
+    "NOTE: Wrote indata_hold (16 rows, 5 columns).",
+    "NOTE: Read 16 rows from indata_hold.",
+    "The MEANS Procedure"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

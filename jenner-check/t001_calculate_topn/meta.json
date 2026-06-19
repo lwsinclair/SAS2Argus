@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_calculate_topn",
+  "source_file": "SASmac/Calculate_TopN.sas",
+  "source_blob_sha": "796baa2a543d9f8e78f9bff86262c15e812c6ae5",
+  "source_commit": "99a59ca512a91f8da014de86efe09d5a8362fd6e",
+  "tier": "mock_data",
+  "notes": "%Calculate_TopN macro shipped verbatim; called against a 12-row enterprise turnover sample to compute the top-2 contributors per region via PROC MEANS IDGROUP. Exercises the dominance-rule prep step."
+}

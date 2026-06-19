@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-19T02:44:22.694072Z",
+  "_captured_run_id": "r_019eddc3aba57622b720f39046d47607",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Variable_Decimals would examine these numeric variables: TURNOVER WEIGHT EMPLOYEES",
+    "VarName",
+    "EMPLOYEES"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

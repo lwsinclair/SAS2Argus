@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-19T01:54:24.004653Z",
+  "_captured_run_id": "r_019edd95a2ff721394910cb63ee17bb6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MEANS",
+    "Output dataset work.turnover_agg has 4 observations",
+    "NOTE: Read 12 rows from DATALINES.",
+    "PROC PRINT completed: 4 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

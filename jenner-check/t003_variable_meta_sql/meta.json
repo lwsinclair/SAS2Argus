@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_variable_meta_sql",
+  "source_file": "SASmac/Variable_Decimals.sas",
+  "source_blob_sha": "6fe6a22be91ffae2df4fa2f9484ae654b7480508",
+  "source_commit": "99a59ca512a91f8da014de86efe09d5a8362fd6e",
+  "tier": "mock_data",
+  "notes": "Numeric-variable selection PROC SQL taken verbatim from Variable_Decimals.sas (select distinct VarName into :_Vars separated by ' ' ... where VarType='N' and VarName not in(meta columns)). Run against a small mock _Variable_Meta table; second PROC SQL prints the selected rows."
+}
